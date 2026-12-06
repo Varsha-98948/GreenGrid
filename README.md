@@ -218,7 +218,7 @@ GreenGrid is built through collaboration, ideas, and a shared interest in making
 *Creator & Developer*
 
 **[Atharva Deshmukh](https://github.com/DeadShotKira)**  
-*Contributor* — Developed the **Friends & Progress** feature and developed the **Chrome Extension**.
+*Contributor* — Contributed to **Friends & Progress** feature and Developed the **Chrome Extension**.
 
 ---
 
