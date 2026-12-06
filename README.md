@@ -1,4 +1,5 @@
 # 🧩 GreenGrid
+
 ### Your coding journey, growing one commit at a time.
 
 > **Every problem solved. Every approach explored. Every revision saved. One place to see how far you've come.**
@@ -95,9 +96,11 @@ Consistency is easier to maintain when you can see it.
 GreenGrid turns your coding activity into a visual record of your progress.
 
 ### Contribution Calendar
+
 Explore your daily coding activity, identify patterns, and keep track of your consistency through a contribution-style calendar.
 
 ### Friends & Progress
+
 Coding doesn't have to be a solo journey.
 
 - Send and accept friend requests.
@@ -215,7 +218,7 @@ GreenGrid is built through collaboration, ideas, and a shared interest in making
 *Creator & Developer*
 
 **[Atharva Deshmukh](https://github.com/DeadShotKira)**  
-*Contributor* — Proposed and implemented the **Friends & Progress** feature.
+*Contributor* — Developed the **Friends & Progress** feature and developed the **Chrome Extension**.
 
 ---
 
